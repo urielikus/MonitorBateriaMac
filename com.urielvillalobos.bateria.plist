@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+  "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.urielvillalobos.bateria</string>
+    <key>ProgramArguments</key>
+    <array>
+        <string>/Users/urielvillalobos/venv-bateria/bin/python3</string>
+        <string>/Users/urielvillalobos/bateria_monitor.py</string>
+    </array>
+    <key>RunAtLoad</key>
+    <true/>
+    <key>KeepAlive</key>
+    <true/>
+    <key>StandardOutPath</key>
+    <string>/tmp/bateria_monitor.log</string>
+    <key>StandardErrorPath</key>
+    <string>/tmp/bateria_monitor_err.log</string>
+</dict>
+</plist>
